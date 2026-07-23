@@ -1,0 +1,30 @@
+# Local Terraform working directories
+**/.terraform/*
+
+# Never commit state
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Real variable files
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Kubeconfig fetched from the cluster -- treat it like a password,
+# it grants full admin control of the cluster
+k3s.yaml
+kubeconfig*
+
+# CLI history / override files
+.terraformrc
+terraform.rc
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+.DS_Store
